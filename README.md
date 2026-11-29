@@ -5,9 +5,8 @@
 **Минималистичная и молниеносная утилита для мониторинга системы, написанная на чистом C.**
 
 [![Language](https://img.shields.io/badge/Language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Platform](https://img.shields.io/badge/Platform-Arch_Linux-1793D1?logo=arch-linux&logoColor=white)]()
 [![Version](https://img.shields.io/badge/Version-1.0-green.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+)
 
 </div>
 
